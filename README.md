@@ -28,7 +28,7 @@
 
 ```bash
 # 1. 複製 VibeCoding 模板
-git clone [https://github.com/vibecoding/vibecoding-template.git](https://github.com/Zenobia000/vibeCoding-mcp.git)
+git clone https://github.com/Zenobia000/vibeCoding-mcp.git
 cd vibeCoding-template
 
 # 2. 安裝依賴並建構系統
